@@ -160,34 +160,34 @@ export default function Kitchen() {
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                  {[
                     { 
-                        title: "Short Sleeve Chef Jacket (White)", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        title: "Gourmet White Jacket - Long Sleeve", 
+                        img: "https://i.postimg.cc/XYTp8VwY/chef-jacket-full.jpg",
                         desc: "Breathable polycotton blend. Stud buttons. Sizes XS-4XL."
                     },
                     { 
-                        title: "Short Sleeve Chef Jacket (White/Black Trim)", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        title: "Premier White Jacket - Short Sleeve", 
+                        img: "https://i.postimg.cc/J099FdKZ/chef-jacket-shortl.jpg",
                         desc: "Stylish contrast trim. Cool vent technology. Sizes XS-4XL."
                     },
                     { 
                         title: "Long Sleeve Chef Jacket (Black)", 
-                        img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/76zc2Nq0/chef-jacket-shortl-black.jpg",
                         desc: "Premium black cotton. Double-breasted. Sizes XS-4XL."
                     },
                     { 
                         title: "Short Sleeve Chef Jacket (Black)", 
-                        img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/Twn7wYcV/chef-jacket-shortl-black-2.jpg",
                         desc: "Modern look. Lightweight fabric. Sizes XS-4XL."
                     },
                     { 
-                        title: "Premium Executive Chef Jacket", 
-                        img: "https://images.pexels.com/photos/4252139/pexels-photo-4252139.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        title: "Customized Chef Jacket", 
+                        img: "https://i.postimg.cc/3NSgrPzr/custmized.jpg",
                         desc: "100% Egyptian Cotton. French cuffs. Hand-rolled buttons."
                     },
                      { 
                         title: "Kitchen Team Uniforms", 
-                        img: "https://images.pexels.com/photos/4253302/pexels-photo-4253302.jpeg?auto=compress&cs=tinysrgb&w=800",
-                        desc: "Outfit your entire brigade with coordinated uniforms."
+                        img: "https://i.postimg.cc/d3pLxvbM/chefs-team.jpg",
+                        desc: "Chefs uniform hire, Workwear rental, Some brilliant chefs wearing jackets"
                     }
                  ].map((item, idx) => (
                     <div key={idx} className="group bg-white p-6 rounded-xl border border-stone-100 hover:shadow-lg transition-all">
@@ -211,17 +211,18 @@ export default function Kitchen() {
 
                  <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                      {[
-                        { title: "Butcher's Apron (Red Stripe)", img: "https://images.pexels.com/photos/5908234/pexels-photo-5908234.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Black/White Stripe)", img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Navy Stripe)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Black)", img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (White)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Blue)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Olive Green)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bib Apron (Bright Green)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Waist Apron (Black)", img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Waist Apron (White)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                        { title: "Bar Apron (Blue)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
+                        { title: "Butcher's Apron (Red Stripe)", img: "https://i.postimg.cc/QM8xSHFK/Chef-Apron-Bib-Butcher-Apron.jpg" },
+                        { title: "Bib Apron (Black/White Stripe)", img: "https://i.postimg.cc/0yxwR5zf/Chef-Apron-Bib-Butcher-Apron.jpg" },
+                        { title: "Bib Apron (Navy Stripe)", img: "https://i.postimg.cc/MK0nDk9v/Chef-Apron-Bib-Butcher-Apron.jpg" },
+                        { title: "Bib Apron (Black)", img: "https://i.postimg.cc/L5t8Nf35/Chef-Apron-Bib-Butcher-Apron-black.jpg" },
+                        { title: "Bib Apron (White)", img: "https://i.postimg.cc/8PkSqq1R/Chef-Apron-Bib-Butcher-Apron-white.jpg" },
+                        { title: "Bib Apron (Blue)", img: "https://i.postimg.cc/xCGwZPBn/Chef-Apron-Bib-Butcher-Apron-blue.jpg" },
+                        { title: "Bib Apron (Royal Blue)", img: "https://i.postimg.cc/mrYpZgj7/Chef-Apron-Bib-Blue.jpg" },
+                        { title: "Chef Apron - Bib - Gray", img: "https://i.postimg.cc/g2FvcFJP/Chef-Apron-Bib-grey.jpg" },
+                        { title: "Green Apron Hire", img: "https://i.postimg.cc/pyNndzP5/Chef-Apron-Bib-green.jpg" },
+                        { title: "Chef Apron - Waist - Black", img: "https://i.postimg.cc/wThkmTZP/black-weist.jpg" },
+                        { title: "Chef Apron - Waist - White", img: "https://i.postimg.cc/m2NQrpFB/white-weist.jpg" },
+                        { title: "Chef Apron - Waist - Blue", img: "https://i.postimg.cc/kgYRV0Mt/blue-weist.jpg" },
                      ].map((item, idx) => (
                         <div key={idx} className="group text-center">
                             <div className="relative aspect-[2/3] w-full mb-4 rounded-xl overflow-hidden shadow-md">
@@ -245,32 +246,32 @@ export default function Kitchen() {
                  {[
                     { 
                         title: "Chef Trousers - Blue/White Check", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/vTGZ2h8W/Chef-Trouser-Blue-White-Check.jpg",
                         desc: "Classic small check pattern. Elasticated waist."
                     },
                     { 
                         title: "Chef Trousers - Black/White Check", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/Y2X7wMdK/Chef-Trouser-Black-White-Check.jpg",
                         desc: "Traditional large check. Comfortable fit."
                     },
                     { 
                         title: "Chef Trousers - Plain Black", 
-                        img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/LXKtXcv5/Chef-Trouser-Black.jpg",
                         desc: "Smart plain black trousers. Durable drill cotton."
                     },
                      { 
                         title: "Chef Trousers - Plain White", 
-                        img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/ydsD2svt/Chef-Trouser-white.jpg",
                         desc: "Classic white kitchen trousers."
                     },
                      { 
                         title: "Baggies - Black/White Patterns", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/sf024YdQ/Chef-Trouser-squre.jpg",
                         desc: "Relaxed fit baggy trousers in various patterns."
                     },
                      { 
                         title: "Baggies - Red/White Check", 
-                        img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800",
+                        img: "https://i.postimg.cc/02Db5zF0/Chef-Trouser-red-squre.jpg",
                         desc: "Bold red check design."
                     },
                  ].map((item, idx) => (
@@ -295,13 +296,14 @@ export default function Kitchen() {
                          <h3 className="text-2xl font-serif font-bold text-purple-700 mb-8 border-b border-stone-300 pb-2">Chef Hat & Headwear</h3>
                          <div className="grid grid-cols-2 gap-6">
                              {[
-                                 { name: "Skull Cap (Black)", img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Skull Cap (White)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Skull Cap (Green)", img: "https://images.pexels.com/photos/6646115/pexels-photo-6646115.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Skull Cap (Check)", img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Zandana (Black)", img: "https://images.pexels.com/photos/887827/pexels-photo-887827.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Zandana (White)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                 { name: "Neckerchief", img: "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&w=800" },
+                                 { name: "Skull Cap (Black)", img: "https://i.postimg.cc/DZ47CDK5/Chef-Hat-Black.jpg" },
+                                 { name: "Skull Cap (White)", img: "https://i.postimg.cc/nhw86k2g/Chef-Hat-white.jpg" },
+                                 { name: "Skull Cap (Green)", img: "https://i.postimg.cc/DyjYZzGv/Chef-Hat-green.jpg" },
+                                 { name: "Skull Cap (Check)", img: "https://i.postimg.cc/pdNCh5LL/Chef-Hat-chessjpg.jpg" },
+                                 { name: "Zandana (Black)", img: "https://i.postimg.cc/MH4RCgc6/Chef-Skull-Cap-Bandana.jpg" },
+                                 { name: "Zandana (White)", img: "https://i.postimg.cc/qBY3vVRH/Chef-Skull-Cap-Bandana-white.jpg" },
+                                 { name: "Chef Scarf - Black", img: "https://i.postimg.cc/SR8CpDcg/black-scarf.jpg" },
+                                 { name: " Chef Scarf - Chase Board ", img: "https://i.postimg.cc/15sftmSz/white-scarf.jpg" },
                              ].map((item, idx) => (
                                  <div key={idx} className="group text-center">
                                      <div className="relative aspect-[2/3] w-full mb-2 rounded-lg overflow-hidden shadow-sm bg-white">
@@ -318,12 +320,12 @@ export default function Kitchen() {
                          <h3 className="text-2xl font-serif font-bold text-purple-700 mb-8 border-b border-stone-300 pb-2">Kitchen Cloths & Oven Cloths</h3>
                          <div className="grid grid-cols-2 gap-6">
                               {[
-                                  { name: "Blue Stripe Kitchen Cloth", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                  { name: "Green Stripe Kitchen Cloth", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                  { name: "Oven Cloth (Thick)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                  { name: "Kitchen Towel (White)", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                  { name: "Waiters Cloth", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
-                                  { name: "Tea Towel", img: "https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=800" },
+                                  { name: "Blue Stripe Kitchen Cloth", img: "https://i.postimg.cc/rpX6Vm6z/Kitchen-Cloth-Tea-Towel-Wonder-Dry.jpg" },
+                                  { name: "Green Stripe Kitchen Cloth", img: "https://i.postimg.cc/dDPR7zqc/green0Kitchen-Cloth-Tea-Towel-Herringbone.jpg" },
+                                  { name: "Oven Cloth (Thick)", img: "https://i.postimg.cc/vHV3QvQs/Oven-Cloth.jpg" },
+                                  { name: "Kitchen Towel (White)", img: "https://i.postimg.cc/ZRwDdYQ8/Kitchen-Cloth-Tea-Towel-Herringbone.jpg" },
+                                  { name: "Microfibre Cloths Polycotton", img: "https://i.postimg.cc/j5f4sxbL/blue-Kitchen-Cloth-Tea-Towel-Herringbone.jpg" },
+                                  { name: "Non Perfumed Hot Towels - White", img: "https://i.postimg.cc/zv0bN6VB/towel-Kitchen-Cloth-Tea-Towel-Herringbone.jpg" },
                               ].map((item, idx) => (
                                   <div key={idx} className="group text-center">
                                       <div className="relative aspect-[2/3] w-full mb-2 rounded-lg overflow-hidden shadow-sm bg-white">

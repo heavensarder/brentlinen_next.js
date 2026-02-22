@@ -43,10 +43,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function Events() {
     const sliderImages = [
-        { src: "https://images.pexels.com/photos/169198/pexels-photo-169198.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Wedding Table Setting" }, // Wedding Table
-        { src: "https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Pink Table Runner and Flowers" }, // Pink Runner/Flowers (Generic Wedding)
-        { src: "https://images.pexels.com/photos/1114425/pexels-photo-1114425.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Banquet Hall Setup" }, // Banquet
-        { src: "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Elegant Chair Covers" }, // Chairs
+        { src: "https://i.postimg.cc/13wS0VwY/event-slider1.jpg", alt: "Wedding Table Setting" }, // Wedding Table
+        { src: "https://i.postimg.cc/xCFBV9LJ/event-slider2.jpg", alt: "Pink Table Runner and Flowers" }, // Pink Runner/Flowers (Generic Wedding)
+        { src: "https://i.postimg.cc/ZRC4d7c5/event-slider3.jpg", alt: "Banquet Hall Setup" }, // Banquet
+        { src: "https://i.postimg.cc/PxpnxLXY/event-slider4.jpg", alt: "Elegant Chair Covers" }, // Chairs
     ];
 
   return (

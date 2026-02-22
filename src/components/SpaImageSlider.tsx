@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
@@ -15,10 +15,11 @@ export default function SpaImageSlider({ images }: SpaImageSliderProps) {
   useEffect(() => {
     if (!images || images.length <= 1) return;
     const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+      setCurrentIndex((prev) => (prev >= images.length - 1 ? 0 : prev + 1));
     }, 4000);
     return () => clearInterval(interval);
-  }, [images, currentIndex]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [images.length]);
 
   const prevSlide = () => {
     const isFirstSlide = currentIndex === 0;

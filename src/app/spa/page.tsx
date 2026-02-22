@@ -43,11 +43,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function Spa() {
   const sliderImages = [
-    { src: "https://images.pexels.com/photos/6663469/pexels-photo-6663469.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Luxury Spa Towel Stack" }, // White Towels
-    { src: "https://images.pexels.com/photos/3209095/pexels-photo-3209095.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Premium Waffle Bathrobe" }, // Bathrobe
-    { src: "https://images.pexels.com/photos/6032205/pexels-photo-6032205.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Pool and Gym Towels" }, // Pool/Gym
-    { src: "https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Relaxing Spa Treatment" }, // Spa Vibe
-    { src: "https://images.pexels.com/photos/4210339/pexels-photo-4210339.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Soft Cotton Face Cloths" }, // Cloths
+    { src: "https://i.postimg.cc/wTYRK5MW/spa-linen-1.jpg", alt: "Luxury Spa Towel Stack" }, // White Towels
+    { src: "https://i.postimg.cc/Sxvy4qVn/spa-linen-2.jpg", alt: "Premium Waffle Bathrobe" }, // Bathrobe
+    { src: "https://i.postimg.cc/pXdbL4mv/spa-linen-3.jpg", alt: "Pool and Gym Towels" }, // Pool/Gym
+    { src: "https://i.postimg.cc/qvCFtT4M/spa-linen-4.jpg", alt: "Relaxing Spa Treatment" }, // Spa Vibe
+    { src: "https://i.postimg.cc/k5vf8MZ9/spa-linen-5.jpg", alt: "Soft Cotton Face Cloths" }, // Cloths
   ];
 
   return (

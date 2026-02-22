@@ -44,7 +44,7 @@ export default function SpaImageSlider({ images }: SpaImageSliderProps) {
   return (
     <div className="w-full max-w-5xl mx-auto">
       {/* Main Slider */}
-      <div className="relative group w-full h-[500px] md:h-[600px] rounded-2xl overflow-hidden shadow-2xl mb-6">
+      <div className="relative group w-full h-[500px] md:h-[600px] rounded-2xl overflow-hidden shadow-lg mb-6">
         <Image
           src={images[currentIndex].src}
           alt={images[currentIndex].alt}
@@ -70,7 +70,7 @@ export default function SpaImageSlider({ images }: SpaImageSliderProps) {
       </div>
 
       {/* Thumbnails */}
-      <div className="flex justify-center gap-4 overflow-x-auto pb-4 px-2 scrollbar-hide">
+      <div className="flex justify-center gap-4 overflow-x-auto pt-4 pb-4 px-2 scrollbar-hide">
         {images.map((slide, slideIndex) => (
           <div
             key={slideIndex}

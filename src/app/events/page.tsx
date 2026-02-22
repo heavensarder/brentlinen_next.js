@@ -45,7 +45,7 @@ export default function Events() {
     const sliderImages = [
         { src: "https://images.pexels.com/photos/169198/pexels-photo-169198.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Wedding Table Setting" }, // Wedding Table
         { src: "https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Pink Table Runner and Flowers" }, // Pink Runner/Flowers (Generic Wedding)
-        { src: "https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Banquet Hall Setup" }, // Banquet
+        { src: "https://images.pexels.com/photos/1114425/pexels-photo-1114425.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Banquet Hall Setup" }, // Banquet
         { src: "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=800", alt: "Elegant Chair Covers" }, // Chairs
     ];
 

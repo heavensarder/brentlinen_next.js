@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
@@ -10,6 +10,15 @@ interface SpaImageSliderProps {
 
 export default function SpaImageSlider({ images }: SpaImageSliderProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  // Auto-play: advance slide every 4 seconds, loop infinitely
+  useEffect(() => {
+    if (!images || images.length <= 1) return;
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+    }, 4000);
+    return () => clearInterval(interval);
+  }, [images, currentIndex]);
 
   const prevSlide = () => {
     const isFirstSlide = currentIndex === 0;
